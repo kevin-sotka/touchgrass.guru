@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3vh5onb9y-ac3.css","style"]
+:HL["/_next/static/media/7015758c94fe7945-s.p.0ggqn9ig56u4s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/a1b1d0384e6aa746-s.p.1q-jjomgjvbjf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/art/meadow-hero.jpg","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"HD_fuGI-iVdLby6x_BNXe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
